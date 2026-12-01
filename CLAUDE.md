@@ -1,6 +1,7 @@
 # Multi-Provider Failover & Rate-Limit Load Balancer
 
 > Role: AI Evaluation, Infrastructure & Reliability Engineer · Project 6
+> Build order: 26 of 40 · Status: not started
 
 ## Goal
 Build a resilient inference proxy supporting automatic failover across OpenAI, Anthropic, and local vLLM/Ollama endpoints when rate limits (429) or latency spikes occur.
